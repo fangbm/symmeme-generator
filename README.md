@@ -3,7 +3,7 @@
 一个纯前端的图片对称处理工具，专为生成对称表情包（Symmetrical Memes）设计。支持自定义对称轴位置和方向，可部署在 Cloudflare Pages 上，无需后端服务器，所有处理均在本地浏览器完成，保护用户隐私。
 
 [![GitHub stars](https://img.shields.io/github/stars/fangbm/symmeme-generator?style=social)](https://github.com/fangbm/symmeme-generator)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/fangbm/symmeme-generator/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-MITNC--1.0-blue.svg)](https://github.com/fangbm/symmeme-generator/blob/main/LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Cloudflare%20Pages-orange)](https://pages.cloudflare.com/)
 [![Tech](https://img.shields.io/badge/tech-HTML5%20Canvas-green)](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
 
